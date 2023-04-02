@@ -51,7 +51,17 @@ estimates = cum_counts / cum_counts.sum(dim=1, keepdims=True)
 ```
 #设置图像大小
 d2l.set_figsize((6,4.5))
+#一共6列，这里循环里面先将tensor转变成numpy进行图形绘制，并给每条曲线设置一个标签（右上角）
 for i in range(6):
-    d2l.plt.plot()
+    d2l.plt.plot(estimates[:, i].numpy(), label=('P(die=' + str(i+1) + ')'))
+#设置一条黑色虚线，值为0.167，即每面骰子的真实概率
+d2l.plt.axhline(y=0.167,color='black',linestyle='dashed')
+#设置横轴标题
+d2l.plt.gca().set_xlabel('Groups of experients')
+#设置纵轴标题
+d2l.plt.gca().set_ylabel('Estimated probability')
+#为每条曲线分配不同的风格
+d2l.plt.legend()
 ```
-![result](../deeplearning/2_6概率论图1.png)
+#### 结果：
+![概率论图1](https://github.com/ischarlotte/deeplearning/blob/main/2_6%E6%A6%82%E7%8E%87%E8%AE%BA%E5%9B%BE1.png)
