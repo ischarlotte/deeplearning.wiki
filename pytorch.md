@@ -46,3 +46,10 @@ counts = multinomial.Multinomial(10, fair_probs).sample((500,))
 cum_counts = counts.cumsum(dim=0)
 #每一行的每个元素处于该行的总数目，即可得到该行每个元素出现的概率， dim=1表示行求和， keepdims=True表示仅在行内进行求和，将6维变成1维
 estimates = cum_counts / cum_counts.sum(dim=1, keepdims=True)
+```
+#### 可视化：
+```
+#设置图像大小
+d2l.set_figsize((6,4.5))
+for i in range(6):
+    d2l.plt.plot()
