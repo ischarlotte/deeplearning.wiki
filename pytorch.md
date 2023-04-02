@@ -53,3 +53,5 @@ estimates = cum_counts / cum_counts.sum(dim=1, keepdims=True)
 d2l.set_figsize((6,4.5))
 for i in range(6):
     d2l.plt.plot()
+```
+![result](./2_6概率论图1.png)
