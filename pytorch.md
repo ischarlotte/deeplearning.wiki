@@ -1,10 +1,10 @@
 ## 2.6 概率
 ### 投骰子实验
 #### 1.导入库：
+[关于d2l](https://github.com/ischarlotte/deeplearning/wiki/about-d2l-and-metaplot)
 ```
 import torch
 from torch.distributions import multinomial
-#
 from d2l import torch as d2l
 ```
 #### 2.模拟抽样
